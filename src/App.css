@@ -1,0 +1,77 @@
+.booking-app {
+  min-height: 100vh;
+}
+
+.hero-panel {
+  background: linear-gradient(135deg, rgba(22, 114, 217, 0.16), rgba(19, 168, 135, 0.2));
+  border: 1px solid rgba(11, 57, 92, 0.18);
+  border-radius: 1rem;
+  animation: revealUp 500ms ease;
+}
+
+.hero-eyebrow {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0b395c;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.booking-form-card {
+  border-radius: 1rem;
+  animation: revealUp 600ms ease;
+}
+
+.booking-column {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 1rem;
+  border: 1px solid #e7edf3;
+  box-shadow: 0 0.5rem 1.1rem rgba(16, 24, 40, 0.05);
+}
+
+.booking-column-upcoming {
+  border-top: 4px solid #0d6efd;
+}
+
+.booking-column-waiting {
+  border-top: 4px solid #fd7e14;
+}
+
+.booking-column-current {
+  border-top: 4px solid #198754;
+}
+
+.patient-card {
+  border: 1px solid #edf1f7;
+  border-radius: 0.75rem;
+  padding: 0.85rem;
+  background: linear-gradient(180deg, #ffffff, #fafcff);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  animation: revealUp 400ms ease;
+}
+
+.patient-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.75rem 1.5rem rgba(16, 24, 40, 0.09);
+}
+
+.empty-state {
+  border: 1px dashed #c8d5e3;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  text-align: center;
+  color: #546b7b;
+  background-color: #f9fbfd;
+}
+
+@keyframes revealUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
